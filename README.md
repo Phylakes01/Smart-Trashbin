@@ -14,6 +14,18 @@ An Arduino-based automated smart trash bin that classifies incoming waste using 
 
 ---
 
+## Wiring Diagram & Prototype Photos
+
+### Reference Wiring Diagram
+![Reference Wiring Diagram](docs/images/wiring-diagram.png)
+
+### Prototype Photos
+| 3-Compartment Bin Assembly | Bench Prototype Setup |
+| :---: | :---: |
+| ![Smart Trashbin 3-Compartment Prototype](docs/images/prototype-1.jpg) | ![Smart Trashbin Bench Prototype](docs/images/prototype-2.jpg) |
+
+---
+
 ## Waste Classification & Features
 
 ### 1. Primary 3-Way Segregation ([`fixed_smart_bin/fixed_smart_bin.ino`](fixed_smart_bin/fixed_smart_bin.ino))
