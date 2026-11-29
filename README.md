@@ -11,18 +11,28 @@ An Arduino-based automated smart trash bin that classifies incoming waste using 
 | [`fixed_smart_bin/fixed_smart_bin.ino`](fixed_smart_bin/fixed_smart_bin.ino) | Primary 3-way waste sorting sketch (**Recyclable/Metal**, **Biodegradable**, **Non-Biodegradable**) with buzzer tones and ultrasonic alcohol spray |
 | [`CLient.ino`](CLient.ino) | Alternative/earlier 2-way sorting sketch (**Biodegradable** vs. **Non-Biodegradable**) with ultrasonic alcohol spray (Arduino Mega pin mapping) |
 | [`smart_bin_alcohol_spray_step_by_step_guide.pdf`](smart_bin_alcohol_spray_step_by_step_guide.pdf) | Step-by-step hardware assembly, external 5V pump wiring, sensor calibration, and troubleshooting guide |
+| `docs/images/` | Prototype photos (`full-assembly.jpg`, `prototype-1.jpg`, `prototype-2.jpg`) and `wiring-diagram.png` |
+| `docs/videos/` | Hardware demonstration recordings (`demo-1.mp4` – `demo-4.mp4`) |
 
 ---
 
-## Wiring Diagram & Prototype Photos
+## Wiring Diagram, Prototype Photos & Demo Videos
+
+### Prototype Photos
+| Full-Assembly Rig | 3-Compartment Bin Assembly | Bench Prototype Setup |
+| :---: | :---: | :---: |
+| ![Smart Trashbin Full-Assembly Rig](docs/images/full-assembly.jpg) | ![Smart Trashbin 3-Compartment Prototype](docs/images/prototype-1.jpg) | ![Smart Trashbin Bench Prototype](docs/images/prototype-2.jpg) |
 
 ### Reference Wiring Diagram
 ![Reference Wiring Diagram](docs/images/wiring-diagram.png)
 
-### Prototype Photos
-| 3-Compartment Bin Assembly | Bench Prototype Setup |
-| :---: | :---: |
-| ![Smart Trashbin 3-Compartment Prototype](docs/images/prototype-1.jpg) | ![Smart Trashbin Bench Prototype](docs/images/prototype-2.jpg) |
+### Demo Videos
+| Recording | File | Size |
+| :--- | :--- | :--- |
+| Prototype Demo 1 | [`docs/videos/demo-1.mp4`](docs/videos/demo-1.mp4) | 1.36 MB |
+| Prototype Demo 2 | [`docs/videos/demo-2.mp4`](docs/videos/demo-2.mp4) | 0.68 MB |
+| Prototype Demo 3 | [`docs/videos/demo-3.mp4`](docs/videos/demo-3.mp4) | 2.36 MB |
+| Prototype Demo 4 | [`docs/videos/demo-4.mp4`](docs/videos/demo-4.mp4) | 1.85 MB |
 
 ---
 
